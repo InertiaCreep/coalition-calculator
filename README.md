@@ -1,17 +1,17 @@
 # News24 Coalition Calculator
 
-Check which coalitions can reach a majority in each of South Africa's 213 metro and local councils, or build your own,
-using the council seats from the 2026 local government elections.
+See the seats in each of South Africa's 213 metro and local councils after the 2026 local government elections, and
+test which combinations of parties would reach a majority.
 
 - **Live page:** https://inertiacreep.github.io/coalition-calculator/
-- **Data:** the Electoral Commission of South Africa (IEC): results declared on 8 November 2026, checked against the IEC's
-  Seat Calculation Detail reports; registered voters and turnout from the IEC's Voter Turnout reports.
+- **Data:** the Electoral Commission of South Africa (IEC): results declared on 8 November 2026, last checked on
+  7 December 2026 against the IEC's Seat Calculation Detail reports (including those reissued after the declaration);
+  registered voters and turnout from the IEC's Voter Turnout reports.
 - **Rules page:** Local Government: Municipal Structures Act 117 of 1998, Municipal Systems Act 32 of 2000, Constitution
   s 160 and s 139, and the Municipal Structures Amendment Bill [B23—2026] (not law).
 
-The page is a single self-contained HTML file. It sets no cookies and loads nothing from other sites. The only request it
-makes is optional: when a reader shares a coalition with the "send a copy to News24" box ticked, it sends the council and the
-parties chosen (nothing personal) to News24's tally.
+The page is a single self-contained HTML file. It sets no cookies, loads nothing from other sites and sends nothing
+anywhere. Reader submissions closed on 24 November 2026.
 
 ## Embed
 
